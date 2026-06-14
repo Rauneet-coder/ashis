@@ -200,16 +200,16 @@ class BalloonGame {
     this.animationId = null;
     this.isRunning = false;
     this.allWishes = [
-      "There's something about the way you laugh — it's honest, it's loud, and it makes everyone around you feel like everything's going to be okay. 🌿",
-      "You have this quiet strength that most people don't even notice, but I do. You handle things with so much grace it's almost unfair. 🍃",
-      "I've seen you stay kind even when the world gave you every reason not to be. That takes more courage than people realise. 🌙",
-      "You walk into a room and the energy just shifts — not because you try, but because you're genuinely that person. ☁️✨",
-      "The way you care about the little things — remembering small details, checking in on people — that's rare, and it matters more than you think. 🌷",
-      "I think what I admire most is that you never pretend to be someone you're not. In a world full of filters, you're refreshingly real. 🪴",
-      "You have this way of making even ordinary moments feel a little more alive. I don't think you even realise you do it. 🌤️",
-      "Some people light up a room. You light up the people in it. There's a difference, and you're the difference. 🕊️",
-      "You've grown so much this year and still stayed the same good-hearted person you've always been. That's not easy — and I respect that. 🌾",
-      "Happy Birthday to someone who deserves every good thing heading her way — and trust me, a lot of good things are heading your way. 🎂🤍"
+      "Happy Birthday Silky! 🎂 May this year bring you endless happiness, good health, and countless moments that make you smile for no reason at all.",
+      "May every dream you've quietly kept in your heart find its way into reality. You deserve every beautiful thing life has to offer. ✨",
+      "I hope your B.Tech journey is filled with success, confidence, amazing opportunities, and memories you'll look back on proudly. 💻🌸",
+      "May you always find people who value your kindness the way you deserve to be valued. ❤️",
+      "No matter how difficult life gets, I hope you never lose that beautiful smile that makes everyone around you feel comfortable. 😊",
+      "May every challenge you face turn into a lesson, every failure into growth, and every success into something even bigger. 🌷",
+      "I wish you a life full of peaceful mornings, exciting adventures, and people who genuinely care about you. 🌿",
+      "May happiness follow you everywhere you go and may your heart always stay as pure as it is today. ✨",
+      "I hope the coming years give you countless reasons to be proud of yourself because honestly, you deserve it. 🌙",
+      "Happy Birthday, Silky. Thank you for being one of the most special people in my life. Never stop being you. 💖"
     ];
     this.maxPops = this.allWishes.length; // exactly 10
     this.wishQueue = [];  // shuffled queue, assigned one per balloon
@@ -456,14 +456,26 @@ class ComplimentSpinner {
     this.text = document.getElementById(textId);
     this.spinBtn = document.getElementById(spinBtnId);
     this.compliments = [
-      "Your laugh is a total remedy for any bad day. 😊✨",
-      "You have an absolutely beautiful heart of gold and a mind of pure fire. 💖🔥",
-      "Classy, super smart, and incredibly sassy—a total power pack. 👑💋",
-      "If you were a star in the night sky, you'd make all the others look dim. 🌌🌟",
-      "Your aesthetic is literally goals, and your energy lights up every single room. 🎀⚡",
-      "You are that rare kind of person who makes absolute strangers feel like old friends. 🌸🍰",
-      "A perfect blend of sweet sugar and spicy attitude! 🍭🌶️",
-      "You inspire people just by being unapologetically yourself. 🦄💎"
+      "Your smile can make someone's entire day better. 😊",
+      "You have one of the kindest hearts I've ever known. ❤️",
+      "You're stronger than you think you are. 🌸",
+      "Your presence makes people feel comfortable. ✨",
+      "You make ordinary conversations feel special. 💫",
+      "You're beautiful inside and out. 🌷",
+      "You have a naturally positive energy. ☀️",
+      "People are lucky to have you in their lives. 💖",
+      "Your kindness never goes unnoticed. 🌿",
+      "You inspire people just by being yourself. 🌟",
+      "You're smart, capable, and incredibly hardworking. 💻",
+      "You have a way of making people smile without trying. 😊",
+      "Your honesty is one of your best qualities. 🤍",
+      "You're the kind of friend everyone wishes for. 🌹",
+      "You make difficult days easier for people around you. ✨",
+      "You deserve every happiness life has to offer. 💝",
+      "Your confidence is quietly inspiring. 🌙",
+      "You have a beautiful soul and a beautiful heart. 🌸",
+      "You're truly one of a kind, Silky. 💫",
+      "Never forget how amazing you are. ❤️"
     ];
     this.isSpinning = false;
 
